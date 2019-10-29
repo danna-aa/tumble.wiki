@@ -10,26 +10,40 @@
 | `created_at`       | datetime      | not null                               |
 | `updated_at`       | datetime      | not null                               |
 ## `Posts`
-| **column name	** | **data type ** | **details**                            |
+| **column name**  | **data type**  | **details**                            |
 |------------------|----------------|----------------------------------------|
 | `id`             | integer	    | not null, indexed, unique, primary key |
-| `body`           | string         | not null                               |
+| `body`           | text           | not null                               |
 | `author_id`      | integer        | not null, indexed, foreign key (user)  |
 | `created_at`     | datetime       | not null                               |
 | `updated_at`     | datetime       | not null                               |
 ## `Likes`
-| **column name	** | **data type ** | **details**                             |
+| **column name**  | **data type** | **details**                             |
 |------------------|----------------|-----------------------------------------|
 | `id`             | integer        | not null, indexed, unique, primary key  |
 | `liker_id`       | integer        | not null, indexed, foreign key \(user\) |
 | `post_id`        | integer        | not null, indexed, foreign key          |
 | `created_at`     | datetime       | not null                                |
 | `updated_at`     | datetime       | not null                                |
-* index on [:chirp_id, :user_id], unique: true
+* index on [:liker_id, :post_id], unique: true
 ## `Reblogs`
-
+| **column name**   | **data type**  | **details**                             |
+|-------------------|----------------|-----------------------------------------|
+| `id`              | integer        | not null, indexed, unique, primary key  |
+| `reblogger_id`    | integer        | not null, indexed, foreign key \(user\) |
+| `post_id`         | integer        | not null, indexed, foreign key          |
+| `created_at`      | datetime       | not null                                |
+| `updated_at`      | datetime       | not null                                |
+* index on [:reblogger_id, :post_id], unique: true
 ## `Follows`
-
+| **column name**  | **data type** | **details**                             |
+|------------------|----------------|-----------------------------------------|
+| `id`             | integer        | not null, indexed, unique, primary key  |
+| `follower_id`    | integer        | not null, indexed, foreign key \(user\) |
+| `followed_id`    | integer        | not null, indexed, foreign key \(user\) |
+| `created_at`     | datetime       | not null                                |
+| `updated_at`     | datetime       | not null                                |
+* index on [:follower_id, :followed_id], unique: true
 ## `Notes` 
 
 ## `Tags`
