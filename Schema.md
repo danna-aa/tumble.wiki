@@ -45,12 +45,27 @@
 | `updated_at`     | datetime       | not null                                |
 * index on [:follower_id, :followed_id], unique: true
 ## `Notes` 
-| **column name**    | **data type** | **details**                              |
-|--------------------|----------------|-----------------------------------------|
-| `id`               | integer        | not null, indexed, unique, primary key  |
-| `note_writer_id`   | integer        | not null, indexed, foreign key \(user\) |
-| `note_receiver_id` | integer        | not null, indexed, foreign key \(user\) |
-| `anonymous`        | boolean        | not null, t/f                           |
-| `created_at`       | datetime       | not null                                |
-| `updated_at`       | datetime       | not null                                |
+| **column name**       | **data type** | **details**                              |
+|-----------------------|----------------|-----------------------------------------|
+| `id`                  | integer        | not null, indexed, unique, primary key  |
+| `note_writer_id`      | integer        | not null, indexed, foreign key \(user\) |
+| `post_id`             | integer        | not null, indexed, foreign key          |
+| `created_at`          | datetime       | not null                                |
+| `updated_at`          | datetime       | not null                                |
+## `Messages` 
+| **column name**       | **data type** | **details**                              |
+|-----------------------|----------------|-----------------------------------------|
+| `id`                  | integer        | not null, indexed, unique, primary key  |
+| `message_writer_id`   | integer        | not null, indexed, foreign key \(user\) |
+| `message_receiver_id` | integer        | not null, indexed, foreign key \(user\) |
+| `anonymous`           | boolean        | not null, t/f                           |
+| `created_at`          | datetime       | not null                                |
+| `updated_at`          | datetime       | not null                                |
 ## `Tags`
+| **column name**       | **data type** | **details**                              |
+|-----------------------|----------------|-----------------------------------------|
+| `id`                  | integer        | not null, indexed, unique, primary key  |
+| `note_writer_id`      | integer        | not null, indexed, foreign key \(user\) |
+| `post_id`             | integer        | not null, indexed, foreign key          |
+| `created_at`          | datetime       | not null                                |
+| `updated_at`          | datetime       | not null                                |
