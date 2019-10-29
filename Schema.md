@@ -13,7 +13,7 @@
 | **column name**  | **data type**  | **details**                            |
 |------------------|----------------|----------------------------------------|
 | `id`             | integer	    | not null, indexed, unique, primary key |
-| `body`           | text           | not null                               |
+| `post_body`      | text           | not null                               |
 | `author_id`      | integer        | not null, indexed, foreign key (user)  |
 | `created_at`     | datetime       | not null                               |
 | `updated_at`     | datetime       | not null                               |
@@ -48,6 +48,7 @@
 | **column name**       | **data type** | **details**                              |
 |-----------------------|----------------|-----------------------------------------|
 | `id`                  | integer        | not null, indexed, unique, primary key  |
+| `note_body`           | text           | not null                                |
 | `note_writer_id`      | integer        | not null, indexed, foreign key \(user\) |
 | `post_id`             | integer        | not null, indexed, foreign key          |
 | `created_at`          | datetime       | not null                                |
@@ -56,15 +57,17 @@
 | **column name**       | **data type** | **details**                              |
 |-----------------------|----------------|-----------------------------------------|
 | `id`                  | integer        | not null, indexed, unique, primary key  |
+| `message_body`        | text           | not null                                |
 | `message_writer_id`   | integer        | not null, indexed, foreign key \(user\) |
 | `message_receiver_id` | integer        | not null, indexed, foreign key \(user\) |
 | `anonymous`           | boolean        | not null, in: {true, false}             |
 | `created_at`          | datetime       | not null                                |
 | `updated_at`          | datetime       | not null                                |
 ## `Tags`
-| **column name**       | **data type** | **details**                              |
+| **column name**       | **data type**  | **details**                             |
 |-----------------------|----------------|-----------------------------------------|
 | `id`                  | integer        | not null, indexed, unique, primary key  |
+| `tag_body`            | string         | not null                                |
 | `tagger_id`           | integer        | not null, indexed, foreign key \(user\) |
 | `post_id`             | integer        | not null, indexed, foreign key          |
 | `created_at`          | datetime       | not null                                |
