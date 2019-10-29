@@ -36,7 +36,7 @@
 | `updated_at`      | datetime       | not null                                |
 * index on [:reblogger_id, :post_id], unique: true
 ## `Follows`
-| **column name**  | **data type** | **details**                             |
+| **column name**  | **data type** | **details**                              |
 |------------------|----------------|-----------------------------------------|
 | `id`             | integer        | not null, indexed, unique, primary key  |
 | `follower_id`    | integer        | not null, indexed, foreign key \(user\) |
@@ -45,5 +45,12 @@
 | `updated_at`     | datetime       | not null                                |
 * index on [:follower_id, :followed_id], unique: true
 ## `Notes` 
-
+| **column name**    | **data type** | **details**                              |
+|--------------------|----------------|-----------------------------------------|
+| `id`               | integer        | not null, indexed, unique, primary key  |
+| `note_writer_id`   | integer        | not null, indexed, foreign key \(user\) |
+| `note_receiver_id` | integer        | not null, indexed, foreign key \(user\) |
+| `anonymous`        | boolean        | not null, t/f                           |
+| `created_at`       | datetime       | not null                                |
+| `updated_at`       | datetime       | not null                                |
 ## `Tags`
