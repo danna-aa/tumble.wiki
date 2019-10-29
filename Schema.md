@@ -58,14 +58,14 @@
 | `id`                  | integer        | not null, indexed, unique, primary key  |
 | `message_writer_id`   | integer        | not null, indexed, foreign key \(user\) |
 | `message_receiver_id` | integer        | not null, indexed, foreign key \(user\) |
-| `anonymous`           | boolean        | not null, t/f                           |
+| `anonymous`           | boolean        | not null, in: {true, false}             |
 | `created_at`          | datetime       | not null                                |
 | `updated_at`          | datetime       | not null                                |
 ## `Tags`
 | **column name**       | **data type** | **details**                              |
 |-----------------------|----------------|-----------------------------------------|
 | `id`                  | integer        | not null, indexed, unique, primary key  |
-| `note_writer_id`      | integer        | not null, indexed, foreign key \(user\) |
+| `tagger_id`           | integer        | not null, indexed, foreign key \(user\) |
 | `post_id`             | integer        | not null, indexed, foreign key          |
 | `created_at`          | datetime       | not null                                |
 | `updated_at`          | datetime       | not null                                |
