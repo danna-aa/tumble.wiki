@@ -14,7 +14,7 @@
 |------------------|----------------|----------------------------------------|
 | `id`             | integer	    | not null, indexed, unique, primary key |
 | `body`           | string         | not null                               |
-| `author_id`      | integer        | not null, indexed, foreign key         |
+| `author_id`      | integer        | not null, indexed, foreign key, (user) |
 | `created_at`     | datetime       | not null                               |
 | `updated_at`     | datetime       | not null                               |
 
