@@ -32,9 +32,9 @@
 | `id`              | integer        | not null, indexed, unique, primary key  |
 | `reblogger_id`    | integer        | not null, indexed, foreign key \(user\) |
 | `post_id`         | integer        | not null, indexed, foreign key          |
-| `created_at`      | datetime       | not null                                |
-| `updated_at`      | datetime       | not null                                |
-* index on [:reblogger_id, :post_id], unique: true
+| `created_at`      | datetime       | not null, indexed                       |
+| `updated_at`      | datetime       | not null, indexed                       |
+* index on [:reblogger_id, :post_id, :created_at], unique: true
 ## `Follows`
 | **column name**  | **data type** | **details**                              |
 |------------------|----------------|-----------------------------------------|
