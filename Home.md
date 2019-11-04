@@ -5,3 +5,4 @@ Welcome to the Fullstack-Project wiki!
 * [MVP List](https://github.com/danna-aa/Fullstack-Project/wiki/MVP-List)
 * [Schema](https://github.com/danna-aa/Fullstack-Project/wiki/Schema)
 * [Sample State](https://github.com/danna-aa/Fullstack-Project/wiki/Sample-State)
+* [Components & Frontend Routes](https://github.com/danna-aa/Fullstack-Project/wiki/Components-&-Frontend-Routes)
