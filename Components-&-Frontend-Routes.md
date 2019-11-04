@@ -2,6 +2,8 @@
 - root
 	- app
 		- nav bar
+			- messages
+			- notifications
 		- main component
 		- footer
 
@@ -16,3 +18,8 @@
 - /posts/new
 - /posts/:postId
 - /posts/:postId/edit
+- /blog/:userId
+- /blog/:userId/followers
+- /likes
+- /explore
+- /inbox
